@@ -1,0 +1,13 @@
+REPORTE DE EJECUCION ETL - BIBLIOTECA
+=============================================
+Nombre del alumno: Ventura Gil Astrid Valeria
+Fecha y hora de ejecucion: 2026-07-05 18:38:54
+Archivo procesado: C:/Users/astri/OneDrive/Documents/UTEZ/9a/Bases de datos/unidad2_etl_biblioteca/data/prestamos_biblioteca_100.csv
+Filas leidas: 100
+Filas cargadas: 98
+Filas rechazadas: 2
+Estado final: FINALIZADO_CON_ERRORES
+
+Errores detectados:
+- Fila CSV 100 | id_registro 5099 | total_multa incorrecto. Esperado: 70.00, recibido: 40.00
+- Fila CSV 101 | id_registro 5002 | id_prestamo duplicado
